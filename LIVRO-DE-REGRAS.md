@@ -204,6 +204,21 @@ Alguns sites vão precisar de back-end (formulários, encomendas, marcações, e
 - Repositório **privado** por defeito, na conta GitHub do Russo: **`sergioferrerira`** (`gh` já tem sessão iniciada neste PC).
 - No fim de cada sessão de trabalho num site: commit + `git push` para o GitHub.
 
+### Base de dados e contas: Firebase por defeito (decisão do Russo, 5 dez. 2026)
+Objetivo: **o máximo de lucro**, sem perder funcionalidades nem a nossa forma de trabalhar.
+- **Firebase em todos os sites de clientes** que precisem de contas, marcações, encomendas, cartões, gestão, etc.:
+  - o plano grátis chega para negócios pequenos;
+  - não pausa;
+  - dá para ter um projeto por cliente sem pagar;
+  - reaproveita-se o que já está feito no Camazo (contas, marcações, cartão de pontos, vales, loja e gestão).
+- **Supabase só quando o projeto é mesmo complexo** e o cliente paga o plano (≈ 25 $/mês por projeto). Exemplos:
+  - muitos relatórios e cruzamentos de dados;
+  - faturação;
+  - uma aplicação grande com muitas tabelas ligadas entre si.
+  - Atenção: no plano grátis do Supabase o projeto **pausa ao fim de 1 semana sem uso** e só há **2 projetos grátis ativos** por conta. Nunca usar o grátis para um site de clientes em produção.
+- Sites que já estejam no Supabase e funcionem **ficam onde estão**. Só se mudam se derem problemas.
+- Na dúvida, perguntar ao Russo antes de começar (com as duas opções e o custo de cada).
+
 ### Pronto para publicar (checklist técnica, tirada da revisão da NiceHealthcare)
 - **Letras alojadas no próprio site** (`frontend/fonts/`, só os pesos usados). Nada de pedidos à Google no site final, por causa do RGPD.
 - **Imagens:**
